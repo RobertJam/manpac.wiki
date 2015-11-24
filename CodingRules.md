@@ -1,4 +1,11 @@
+# Rulez
 - commits fonctionnels
+- on casse pas le code des copains ou alors on en parle avec eux
+- le master est suivi par les graphistes/game designer/etc donc il doit *toujours* fonctionner
+- dev long si possible dans des branches autres
+
+
+# Architecture
 - dossiers:
   - assets/ => toutes les "data" de jeu (images, son, ...)
   - libs/   => bibliotheques externes (pas écrites par nous)
