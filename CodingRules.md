@@ -8,6 +8,7 @@
 
 # Architecture
 - dossiers:
+  - docs: tout ce qui aide les autres dev a utiliser ce qu'on a fait
   - assets/ => toutes les "data" de jeu (images, son, ...)
   - libs/   => bibliotheques externes (pas écrites par nous)
   - states/ => ecrans du jeu (titre, lobby, in-game, score, ...)
