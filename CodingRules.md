@@ -1,7 +1,7 @@
 - commits fonctionnels
 - architecture du projet:
-  
-      /---
+
+     /---
         |- main.lua
         |- conf.lua
         |- assets/ => toutes les "data" de jeu (images, son, ...)
