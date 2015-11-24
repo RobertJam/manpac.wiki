@@ -1,4 +1,5 @@
 # Rulez
+- ASCII uniquement
 - commits fonctionnels
 - on casse pas le code des copains ou alors on en parle avec eux
 - le master est suivi par les graphistes/game designer/etc donc il doit *toujours* fonctionner
